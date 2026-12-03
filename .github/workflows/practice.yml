@@ -1,6 +1,8 @@
 name: My First Factory
 on: 
   push:
+    branches: [main]
+    paths: ['src/**']
   workflow_dispatch:
 jobs:
   say-hello:
