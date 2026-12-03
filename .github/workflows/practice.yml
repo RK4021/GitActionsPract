@@ -1,5 +1,7 @@
 name: My First Factory
-on: push
+on: 
+  push:
+  workflow_dispatch:
 jobs:
   say-hello:
     runs-on: ubuntu-latest
