@@ -1,0 +1,8 @@
+name: Factory deployment
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Where to deploy
+        required: true
+        default: staging
